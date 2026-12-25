@@ -1,18 +1,24 @@
-<section class="section section--alt" id="experience" aria-labelledby="experience-heading">
+<section class="section section--alt" id="experience" tabindex="-1" aria-labelledby="experience-heading">
   <div class="container">
-    <header class="section__header reveal">
-      <span class="section__eyebrow">Experience</span>
-      <h2 class="section__title" id="experience-heading">Where I've delivered impact</h2>
+    <header class="section__header reveal-item">
+      <span class="section__eyebrow">02 / Experience</span>
+      <h2 class="section__title" id="experience-heading">Career trajectory &amp; verified impact</h2>
+      <p class="section__subtitle">
+        5.5+ years shipping AI, ML, and data engineering solutions across global healthcare and enterprise teams.
+      </p>
     </header>
 
     <div class="timeline">
       {% for job in site.data.experience %}
-      <article class="timeline__item reveal" style="--reveal-delay: {{ forloop.index0 | times: 100 }}ms">
+      <article class="timeline__item reveal-item">
         <div class="timeline__marker" aria-hidden="true"></div>
-        <div class="timeline__card glass">
+        <div class="timeline__card surface">
           <header class="timeline__header">
             <div>
-              <h3 class="timeline__role">{{ job.role }}</h3>
+              <div class="timeline__role-row">
+                <h3 class="timeline__role">{{ job.role }}</h3>
+                <span class="timeline__badge">{{ job.duration }}</span>
+              </div>
               <p class="timeline__company">{{ job.company }}</p>
             </div>
             <div class="timeline__meta">
@@ -20,11 +26,33 @@
               <span class="timeline__location">{{ job.location }}</span>
             </div>
           </header>
+
+          <p class="timeline__summary">{{ job.summary }}</p>
+
+          {% if job.metrics %}
+          <dl class="timeline__metrics">
+            {% for metric in job.metrics %}
+            <div class="timeline__metric">
+              <dt>{{ metric.label }}</dt>
+              <dd>{{ metric.value }}</dd>
+            </div>
+            {% endfor %}
+          </dl>
+          {% endif %}
+
           <ul class="timeline__highlights" role="list">
             {% for highlight in job.highlights %}
             <li>{{ highlight }}</li>
             {% endfor %}
           </ul>
+
+          {% if job.stack %}
+          <ul class="tag-list timeline__stack" role="list" aria-label="Technologies used at {{ job.company }}">
+            {% for item in job.stack %}
+            <li class="tag">{{ item }}</li>
+            {% endfor %}
+          </ul>
+          {% endif %}
         </div>
       </article>
       {% endfor %}

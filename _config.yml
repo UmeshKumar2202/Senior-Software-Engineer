@@ -1,18 +1,34 @@
 title: Umesh Kumar Komati
-tagline: AI & Data Engineering
+role: Software Engineering Senior Analyst
+tagline: Data Science, GenAI & Machine Learning
 email: umeshkumarkomati@gmail.com
 phone: "+91 7674062202"
+phone_raw: "917674062202"
+whatsapp_url: "https://wa.me/917674062202?text=Hi%20Umesh%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect."
 location: Hyderabad, India
 resume_url: /pdf/Resume.pdf
 profile_image: /assets/img/profile.jpeg
+site_url: https://umeshkumar2202.github.io/Senior-Software-Engineer/
 
 social:
   linkedin: https://www.linkedin.com/in/umesh-kumar-komati-25ab561b3
   github: https://github.com/UmeshKumar2202
   email: mailto:umeshkumarkomati@gmail.com
+  phone: tel:+917674062202
+  whatsapp: "https://wa.me/917674062202?text=Hi%20Umesh%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect."
 
 description: >-
-  Senior AI & Data Engineer building production ML pipelines, GenAI systems,
-  and scalable analytics platforms for healthcare and enterprise.
+  Software Engineering Senior Analyst specializing in Data Science, Machine Learning,
+  and GenAI with 5.5+ years of experience building Python & SQL pipelines, LangGraph
+  agents, predictive ML models, and AWS cloud platforms for healthcare and enterprise.
 
 # Custom portfolio — no remote theme
+markdown: kramdown
+permalink: pretty
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - CLEANUP_LOG.md
+  - script
+  - docs
+  - jekyll-theme-minimal.gemspec

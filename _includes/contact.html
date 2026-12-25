@@ -1,29 +1,80 @@
-<section class="section" id="contact" aria-labelledby="contact-heading">
+<section class="section" id="contact" tabindex="-1" aria-labelledby="contact-heading">
   <div class="container">
-    <div class="contact reveal">
-      <div class="contact__content">
-        <span class="section__eyebrow">Contact</span>
-        <h2 class="section__title" id="contact-heading">Let's build something impactful</h2>
-        <p class="contact__text">
-          Open to senior AI, data engineering, and ML platform roles.
-          Reach out for collaborations, consulting, or just to connect.
+    <div class="contact-shell surface reveal-item">
+      <div class="contact-shell__glow" aria-hidden="true"></div>
+
+      <div class="contact-shell__header">
+        <span class="section__eyebrow">05 / Contact Us</span>
+        <h2 class="section__title" id="contact-heading">Let's build something extraordinary</h2>
+        <p class="contact-shell__text">
+          Open to Data Science, Machine Learning, and GenAI Engineer opportunities,
+          technical collaborations, or quick chats. Reach out directly on WhatsApp, phone, or email.
         </p>
+
+        <div class="contact-shell__ctas">
+          <a class="btn btn--whatsapp btn--lg" href="{{ site.social.whatsapp }}" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L.05 24l6.3-1.65a11.88 11.88 0 0 0 5.71 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.43Zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89a9.82 9.82 0 0 1 7 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.88-9.91 9.88Zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+            Chat on WhatsApp
+          </a>
+          <a class="btn btn--primary btn--lg" href="{{ site.social.email }}">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+            Send Email
+          </a>
+          <a class="btn btn--ghost btn--lg" href="{{ site.social.phone }}">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call {{ site.phone }}
+          </a>
+        </div>
       </div>
 
-      <div class="contact__actions">
-        <a class="btn btn--primary btn--lg" href="{{ site.social.email }}">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
-          Email Me
-        </a>
-        <a class="btn btn--ghost btn--lg contact__btn-secondary" href="{{ site.social.linkedin }}" target="_blank" rel="noopener">
-          LinkedIn
-        </a>
-      </div>
+      <address class="contact-grid">
+        <div class="contact-tile">
+          <div class="contact-tile__info">
+            <span class="contact-tile__label">WhatsApp</span>
+            <a class="contact-tile__value" href="{{ site.social.whatsapp }}" target="_blank" rel="noopener noreferrer">{{ site.phone }}</a>
+          </div>
+          <a class="contact-tile__action" href="{{ site.social.whatsapp }}" target="_blank" rel="noopener noreferrer">Open ↗</a>
+        </div>
 
-      <address class="contact__info glass">
-        <span>{{ site.email }}</span>
-        <span aria-hidden="true">·</span>
-        <span>{{ site.location }}</span>
+        <div class="contact-tile">
+          <div class="contact-tile__info">
+            <span class="contact-tile__label">Phone</span>
+            <a class="contact-tile__value" href="{{ site.social.phone }}">{{ site.phone }}</a>
+          </div>
+          <button type="button" class="contact-tile__action" data-copy="{{ site.phone }}" data-copy-label="Phone number">Copy</button>
+        </div>
+
+        <div class="contact-tile">
+          <div class="contact-tile__info">
+            <span class="contact-tile__label">Email</span>
+            <a class="contact-tile__value" href="{{ site.social.email }}">{{ site.email }}</a>
+          </div>
+          <button type="button" class="contact-tile__action" data-copy="{{ site.email }}" data-copy-label="Email address">Copy</button>
+        </div>
+
+        <div class="contact-tile">
+          <div class="contact-tile__info">
+            <span class="contact-tile__label">LinkedIn</span>
+            <a class="contact-tile__value" href="{{ site.social.linkedin }}" target="_blank" rel="noopener noreferrer">umesh-kumar-komati</a>
+          </div>
+          <a class="contact-tile__action" href="{{ site.social.linkedin }}" target="_blank" rel="noopener noreferrer">Connect ↗</a>
+        </div>
+
+        <div class="contact-tile">
+          <div class="contact-tile__info">
+            <span class="contact-tile__label">GitHub</span>
+            <a class="contact-tile__value" href="{{ site.social.github }}" target="_blank" rel="noopener noreferrer">@UmeshKumar2202</a>
+          </div>
+          <a class="contact-tile__action" href="{{ site.social.github }}" target="_blank" rel="noopener noreferrer">Explore ↗</a>
+        </div>
+
+        <div class="contact-tile">
+          <div class="contact-tile__info">
+            <span class="contact-tile__label">Resume &amp; Location</span>
+            <span class="contact-tile__value">{{ site.location }}</span>
+          </div>
+          <a class="contact-tile__action" href="{{ site.resume_url | relative_url }}" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+        </div>
       </address>
     </div>
   </div>

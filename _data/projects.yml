@@ -1,65 +1,244 @@
-- title: AI-Powered Spend Analytics Chatbot
+- id: intelligent-qe
+  title: Intelligent QE Application
+  subtitle: End-to-End Agentic AI & Quality Engineering Platform
+  category: GenAI · Agentic AI · AWS
+  filter: genai
+  featured: true
+  hero_span: true
+  diagram: qe
+  year: "2025 — Present"
+  role: Lead AI & Full-Stack Engineer
+  summary: >-
+    Unified AI-powered QA platform combining predictive ML, LangGraph-inspired LLM
+    workflows, RAG, an integrated SQL workspace, and DAG orchestration on AWS.
+  description: >-
+    Designed and deployed an end-to-end AI-powered QA platform integrating predictive ML,
+    LLM-based workflows, and AWS to automate test planning, test case/script generation,
+    SQL development and execution, and DAG orchestration through a unified web application.
+  problem: >-
+    Enterprise QA teams spent excessive effort manually translating Jira stories and FRS
+    documents into test plans, scripts, and SQL validations across fragmented tools.
+  solution: >-
+    Architected a modular FastAPI platform with LangGraph-inspired AI orchestration that
+    pairs a predictive model trained on 3 years of historical test cases with context-grounded
+    RAG retrieval, structured output validation, an embedded SQL runner, and DAG execution.
+  architecture:
+    - step: "01"
+      label: Context Ingestion
+      detail: Jira user stories, FRS docs & 3 yrs historical tests
+    - step: "02"
+      label: Predictive ML + RAG
+      detail: Scenario relevance ranking & context retrieval
+    - step: "03"
+      label: LLM Orchestration
+      detail: LangGraph-inspired FastAPI agent workflow
+    - step: "04"
+      label: Unified Workspace
+      detail: Test plans, SQL execution & DAG triggers
+    - step: "05"
+      label: AWS Production
+      detail: ECS, ECR, VPC, Secrets Manager & CloudWatch
+  highlights:
+    - Architected a modular, LangGraph-inspired AI workflow using Python and FastAPI integrating predictive ML, context-based retrieval (RAG), prompt engineering, and LLM orchestration.
+    - Trained a predictive model on three years of historical test cases to surface relevant scenarios and ground intelligent test generation.
+    - Integrated Jira business requirements and FRS documents with model outputs to generate context-aware test cases, test plans, and test scripts.
+    - Built an integrated SQL workspace enabling testers to author, edit, and execute SQL queries inside the same application.
+    - Implemented DAG execution capabilities so testers can trigger and manage data pipeline workflows directly from the web UI.
+    - Deployed end-to-end on AWS with cloud database/storage services, CI/CD pipelines, GitHub Actions, and monitoring dashboards.
+  metrics:
+    - label: Training corpus
+      value: "3 yrs history"
+    - label: Stack
+      value: "FastAPI · AWS"
+    - label: Workflow
+      value: "RAG + Agentic"
+  tech: [GenAI, Python, FastAPI, LangGraph, RAG, SQL, AWS ECS, ECR, CloudWatch, GitHub Actions]
+
+- id: spend-analytics
+  title: Spend Analytics Dashboard
+  subtitle: Natural-Language BI Chatbot & Executive KPI Suite
   category: GenAI · NLP · Analytics
-  description: >-
-    LLM-powered chatbot enabling business users to query spend data in natural language,
-    with real-time KPI dashboards and NL-to-SQL translation for self-service analytics.
-  tech: [Python, LLM, NLP, SQL, React, Tableau, AWS]
+  filter: genai
   featured: true
-  metrics:
-    - label: Reporting time
-      value: "−60%"
-    - label: Self-service queries
-      value: "10K+"
-
-- title: TAMR Workforce Analytics Pipeline
-  category: Data Engineering · MLOps
+  hero_span: false
+  diagram: spend
+  year: "2025 — Present"
+  role: AI & Analytics Engineer
+  summary: >-
+    AI-powered spend analytics pairing an LLM natural-language-to-SQL chatbot with
+    interactive Tableau KPI dashboards for real-time executive decision-making.
   description: >-
-    End-to-end Airflow orchestration integrating ML model outputs into downstream ETL,
-    with TAMR clustering and Tableau visualizations for workforce analytics.
-  tech: [Python, Airflow, SQL, TAMR, Tableau, AWS Lambda]
+    Developed an AI-powered spend analytics solution combining an LLM-based chatbot and
+    interactive Tableau dashboards to enable natural-language data exploration, real-time
+    insights, and data-driven business decisions.
+  problem: >-
+    Business stakeholders depended on manual analyst cycles to slice spend datasets and
+    answer ad-hoc financial questions, slowing timely decision-making.
+  solution: >-
+    Built an NLP-driven LLM chatbot with prompt engineering and backend query integration
+    to translate plain-English questions into accurate SQL, paired with dynamic Tableau KPI dashboards.
+  architecture:
+    - step: "01"
+      label: Spend Pipelines
+      detail: Multi-source ingestion, cleaning & schema prep
+    - step: "02"
+      label: NL-to-SQL Layer
+      detail: Prompt-engineered LLM & tuned context model
+    - step: "03"
+      label: Backend Retrieval
+      detail: Business-specific queries & structured outputs
+    - step: "04"
+      label: Tableau Dashboards
+      detail: Dynamic KPIs & real-time spend insights
+  highlights:
+    - Developed an LLM-powered chatbot using NLP and prompt engineering for natural-language querying and SQL generation over spend datasets.
+    - Built data pipelines to ingest, preprocess, and structure spend data, fine-tuning models to improve contextual accuracy.
+    - Integrated backend data sources to retrieve accurate, business-specific insights with grounded responses.
+    - Designed interactive Tableau dashboards with dynamic KPIs to monitor spending patterns and accelerate data-driven decisions.
+  metrics:
+    - label: Query mode
+      value: "NL → SQL"
+    - label: BI layer
+      value: "Real-time KPIs"
+  tech: [Python, LLM, NLP, Deep Learning, Prompt Engineering, SQL, Tableau, AWS]
+
+- id: tamr-clustering
+  title: TAMR Clustering App
+  subtitle: Healthcare Workforce Analytics & Automated ML Pipelines
+  category: Data Engineering · ML/DL
+  filter: data
   featured: true
+  hero_span: false
+  diagram: tamr
+  year: "2024 — 2025"
+  role: Data & ML Engineer
+  summary: >-
+    Healthcare platform unifying Airflow ETL orchestration, TAMR entity clustering,
+    BERT/LSTM/RF models, Tableau analytics, and Opkey continuous testing.
+  description: >-
+    A healthcare application built with cross-functional teams to develop ML/DL models
+    and end-to-end Airflow data pipelines that automate ingestion, transformation,
+    clustering, and model output integration.
+  problem: >-
+    Fragmented healthcare workforce datasets required repeatable monthly ingestion,
+    entity resolution, and reliable integration of ML predictions into downstream systems.
+  solution: >-
+    Engineered automated Python and Airflow DAG pipelines coupled with TAMR clustering,
+    diverse ML/DL models (Decision Trees, Random Forest, BERT, LSTM), and Tableau/Matplotlib reporting.
+  architecture:
+    - step: "01"
+      label: Airflow DAGs
+      detail: Automated monthly ETL ingestion & transforms
+    - step: "02"
+      label: TAMR Clustering
+      detail: Entity clustering & scalable data models
+    - step: "03"
+      label: ML / DL Suite
+      detail: Random Forest, Decision Trees, BERT & LSTM
+    - step: "04"
+      label: Viz & QA
+      detail: Tableau, Matplotlib & Opkey continuous tests
+  highlights:
+    - Developed end-to-end data pipelines in Python and Airflow to automate ingestion, transformation, and ML output integration.
+    - Built machine learning and deep learning models using Decision Trees, Random Forest, BERT, and LSTM for workforce insights.
+    - Leveraged TAMR to create data clusters and scalable data models for healthcare workforce analytics.
+    - Produced Tableau and Matplotlib visualizations communicating actionable insights to stakeholders.
+    - Automated monthly ETL workflows with Airflow DAGs and supported continuous testing through Opkey.
   metrics:
-    - label: Pipeline automation
-      value: "100%"
-    - label: Monthly ETL runs
-      value: "Automated"
+    - label: Orchestration
+      value: "Airflow DAGs"
+    - label: Models
+      value: "BERT · LSTM · RF"
+  tech: [Python, Airflow, TAMR, BERT, LSTM, Random Forest, Tableau, Matplotlib, Opkey]
 
-- title: FAH Claims Prediction Engine
-  category: Machine Learning · Healthcare
+- id: databricks-migration
+  title: Legacy Oracle to Databricks Migration
+  subtitle: Cloud Data Warehouse & Reporting Modernization
+  category: Data Engineering · Databricks
+  filter: data
+  featured: false
+  hero_span: false
+  diagram: migration
+  year: "2025 — Present"
+  role: Data Modernization Engineer
+  summary: >-
+    Translated legacy Oracle procedures, functions, XML, and WebFOCUS reports into
+    maintainable Python and SQL workflows migrated to Databricks.
   description: >-
-    Predictive model for insurance claim values and coverage types — from EDA and feature
-    engineering through model tuning on AWS Lambda with production-grade data workflows.
-  tech: [Python, AWS Lambda, SQL, S3, Pandas, Scikit-learn]
-  featured: true
+    Modernized legacy healthcare reporting and procedural workloads by translating complex
+    Oracle procedures, functions, XML definitions, and WebFOCUS reports into modular
+    Python and SQL pipelines on Databricks.
+  problem: >-
+    Legacy Oracle PL/SQL, XML, and WebFOCUS reporting assets created maintenance overhead
+    and limited cloud scalability for modern analytics and AI workloads.
+  solution: >-
+    Systematically reverse-engineered business logic, translated procedures and reports into
+    clean Python and SQL, and validated parity during migration to Databricks.
+  architecture:
+    - step: "01"
+      label: Legacy Audit
+      detail: Oracle procedures, functions, XML & WebFOCUS
+    - step: "02"
+      label: Code Translation
+      detail: Modular Python & cloud-optimized SQL
+    - step: "03"
+      label: Databricks Target
+      detail: Scalable cloud lakehouse execution
+    - step: "04"
+      label: Validation
+      detail: End-to-end parity & data quality checks
+  highlights:
+    - Converted legacy Oracle stored procedures, functions, and XML logic into Python and SQL.
+    - Migrated legacy WebFOCUS analytical reports onto Databricks for unified, modern execution.
+    - Performed preprocessing, exploratory analysis, and validation to preserve data accuracy and downstream compatibility.
   metrics:
-    - label: Data sources
-      value: "Multi-source"
+    - label: Target platform
+      value: "Databricks"
+    - label: Migrated
+      value: "Oracle · XML · WF"
+  tech: [Databricks, Python, Oracle SQL, XML, WebFOCUS, ETL, Data Validation]
 
-- title: Healthcare Finance ETL & Automation
-  category: Test Automation · ETL
-  description: >-
-    Robust Selenium-Java automation framework with Cucumber BDD, Jenkins CI pipelines,
-    and SQL-driven ETL validation for healthcare finance applications.
-  tech: [Java, Selenium, Cucumber, Jenkins, SQL, TestNG]
+- id: msc-research-suite
+  title: MSc AI & ML Research Portfolio
+  subtitle: Liverpool John Moores University · 2022 — 2024
+  category: Deep Learning · NLP · Big Data
+  filter: ml
   featured: false
+  hero_span: false
+  diagram: research
+  year: "2022 — 2024"
+  role: Postgraduate Researcher
+  summary: >-
+    Applied research portfolio spanning time-series forecasting, telecom churn modeling,
+    lexical/syntactic NLP, automated Airflow pipelines, and PySpark analytics.
+  description: >-
+    Key postgraduate projects completed during the Master of Science in Machine Learning & AI
+    at Liverpool John Moores University (UK), covering classical ML, deep learning, NLP,
+    and distributed data engineering.
+  problem: >-
+    Real-world ML requires mastering the full lifecycle from noisy raw sequences and text
+    corpora to distributed processing and automated orchestration.
+  solution: >-
+    Delivered end-to-end notebooks, models, and pipelines spanning PySpark analytics,
+    Airflow automation, deep sequence modeling (LSTM/RNN/CNN), transfer learning, and NLP.
+  architecture:
+    - step: "01"
+      label: Data & Spark
+      detail: PySpark analytics & Airflow data pipelines
+    - step: "02"
+      label: NLP Processing
+      detail: Lexical, syntactic & Word2Vec / BERT modeling
+    - step: "03"
+      label: Sequence & ML
+      detail: Time series, LSTM, SVM, RF & Clustering
+  highlights:
+    - Telecom Churn Case Study & Time Series Analysis using predictive modeling and deep sequence networks.
+    - Lexical and Syntactic NLP Processing using NLTK, Word2Vec, transfer learning, BERT, and GPT concepts.
+    - Built Automated Data Pipelines with Airflow and large-scale Analytics using PySpark.
+    - Evaluated models across Decision Trees, Random Forest, Naive Bayes, SVM, Clustering, CNN, RNN, and LSTM.
   metrics:
-    - label: Test coverage
-      value: "↑ 40%"
-    - label: Manual effort
-      value: "−35%"
-
-- title: Coverage & Claims Anomaly Detection
-  category: ML · Insurance Analytics
-  description: >-
-    ML model to trace data abnormalities in coverage and claims datasets with numerous
-    null values, producing reliable monthly coverage and claims outputs.
-  tech: [Python, SQL, Pandas, Random Forest, ETL]
-  featured: false
-
-- title: Telecom Churn & Time Series Analysis
-  category: Deep Learning · Research
-  description: >-
-    Academic research applying LSTM networks and time-series forecasting for telecom
-    churn prediction — part of MSc Machine Learning & AI at Liverpool John Moores University.
-  tech: [PyTorch, LSTM, Pandas, Scikit-learn, PySpark]
-  featured: false
+    - label: Degree
+      value: "MSc AI & ML"
+    - label: Institution
+      value: "LJMU, UK"
+  tech: [PySpark, Airflow, PyTorch, TensorFlow, Keras, BERT, LSTM, NLTK, Word2Vec, Scikit-learn, MLOps]

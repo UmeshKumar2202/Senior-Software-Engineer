@@ -1,81 +1,47 @@
-# Umesh Kumar Komati - Portfolio
+# Umesh Kumar Komati — Portfolio
 
-**Senior AI & Data Engineer** | Building Production ML Pipelines & GenAI Systems
-
----
-
-## 👋 About Me
-
-I'm a Senior AI & Data Engineer with expertise in building production machine learning pipelines, GenAI systems, and scalable analytics platforms for healthcare and enterprise. Based in Hyderabad, India.
-
-**Technical Focus:**
-- Machine Learning & Deep Learning
-- Data Engineering & Analytics
-- GenAI & LLM Applications
-- Cloud Infrastructure & DevOps
-- Healthcare & Enterprise Solutions
+**Software Engineering Senior Analyst | Data Science, GenAI & Machine Learning**  
+~5.5 years building end-to-end ML solutions, Python & SQL analytics, agentic GenAI applications, and scalable AWS cloud pipelines. Based in Hyderabad, India.
 
 ---
 
-## 🔗 Quick Links
+## Live Links & Contact
 
-- **Portfolio Website:** [https://umeshkumar2202.github.io/Senior-Software-Engineer/](https://umeshkumar2202.github.io/Senior-Software-Engineer/)
-- **Resume:** [Download PDF](./Resume.pdf)
+- **Portfolio Website:** https://umeshkumar2202.github.io/Senior-Software-Engineer/
+- **WhatsApp:** [Chat on WhatsApp (+91 7674062202)](https://wa.me/917674062202?text=Hi%20Umesh%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect.)
+- **Phone:** [+91 7674062202](tel:+917674062202)
 - **Email:** [umeshkumarkomati@gmail.com](mailto:umeshkumarkomati@gmail.com)
-- **Phone:** +91 7674062202
-- **Location:** Hyderabad, India
-
----
-
-## 🌐 Connect With Me
-
 - **LinkedIn:** [linkedin.com/in/umesh-kumar-komati-25ab561b3](https://www.linkedin.com/in/umesh-kumar-komati-25ab561b3)
 - **GitHub:** [github.com/UmeshKumar2202](https://github.com/UmeshKumar2202)
-- **Email:** [umeshkumarkomati@gmail.com](mailto:umeshkumarkomati@gmail.com)
+- **Resume:** [Download PDF](./Resume.pdf)
 
 ---
 
-## 💼 Tech Stack
+## Highlighted Projects
 
-**Languages:** Python, SQL, JavaScript, Java, Scala, Shell
-
-**Frameworks & Tools:**
-- **ML/AI:** TensorFlow, PyTorch, Scikit-learn, LangChain, HuggingFace
-- **Data:** Apache Spark, Kafka, Airflow, Pandas, NumPy
-- **Cloud:** AWS, GCP, Azure
-- **DevOps:** Docker, Kubernetes, Jenkins, GitLab CI/CD
-- **Databases:** PostgreSQL, MongoDB, Redis, Elasticsearch
-
-**Frontend:** React, HTML, CSS, SCSS, JavaScript
+1. **Intelligent QE Application** — End-to-end GenAI/QA platform with Python, FastAPI, LangGraph-inspired orchestration, RAG over 3 years of test history, Jira/FRS integration, SQL workspace, DAG execution, and AWS ECS deployment.
+2. **Spend Analytics Dashboard** — LLM-powered NL-to-SQL chatbot paired with interactive Tableau KPI dashboards for real-time spend analytics.
+3. **TAMR Clustering App** — Healthcare workforce analytics combining Airflow DAGs, TAMR clustering, BERT/LSTM/Random Forest models, Tableau visualizations, and Opkey automation.
+4. **Legacy Oracle & WebFOCUS to Databricks Migration** — Modernized legacy Oracle procedures, functions, XML, and WebFOCUS reports into Python and SQL on Databricks.
+5. **MSc AI & ML Research Portfolio** — Time-series analysis, telecom churn, NLP, Airflow pipelines, and PySpark analytics (Liverpool John Moores University, UK).
 
 ---
 
-## 🎯 Featured Projects
+## Technical Stack
 
-Explore my portfolio website to see detailed project case studies, technical implementations, and professional achievements.
-
-**[Visit My Portfolio →](https://umeshkumar2202.github.io/Senior-Software-Engineer/)**
-
----
-
-## 📄 Resume
-
-For detailed information about my professional experience, skills, and education:
-
-**[Download Resume PDF →](./Resume.pdf)**
+- **AI / ML & GenAI:** LangGraph, LangChain, RAG, LLM, Prompt Engineering, PyTorch, TensorFlow, scikit-learn, BERT, LSTM, NLP
+- **Languages & Backend:** Python, FastAPI, Oracle SQL, REST APIs, JavaScript, Java
+- **Cloud & DevOps:** AWS (ECS, ECR, S3, Lambda, DynamoDB, IAM, VPC, Secrets Manager, CloudWatch), GitHub Actions, Terraform, Jenkins, CI/CD, Git, Azure (AZ-900)
+- **Data Engineering & BI:** Apache Airflow, PySpark, Pandas, NumPy, EDA, ETL, TAMR, Tableau, OBIEE, Matplotlib, Seaborn, Databricks
+- **Delivery:** Agile/Scrum, Jira, Confluence, Zephyr, ALM, Atlassian, Opkey
 
 ---
 
-## 📧 Get In Touch
+## Local Development (Jekyll / GitHub Pages)
 
-I'm always open to discussing:
-- Machine Learning & AI Solutions
-- Data Engineering Challenges
-- GenAI & LLM Applications
-- Collaboration & Opportunities
+This site is built with Jekyll and deploys seamlessly via GitHub Pages (no Node build step required). Both `./Resume.pdf` and `./pdf/Resume.pdf` are kept in sync.
 
-**Email:** umeshkumarkomati@gmail.com  
-
----
-
-**Let's build something amazing together! 🚀**
+```bash
+bundle install
+bundle exec jekyll serve
+```

@@ -2,89 +2,122 @@
   <div class="hero__bg" aria-hidden="true">
     <div class="hero__orb hero__orb--1"></div>
     <div class="hero__orb hero__orb--2"></div>
-    <div class="hero__orb hero__orb--3"></div>
     <div class="hero__grid"></div>
   </div>
 
-  <div class="container hero__inner">
-    <div class="hero__content reveal">
-      <div class="hero__badge glass">
-        <span class="hero__badge-dot" aria-hidden="true"></span>
-        Available for senior AI &amp; data roles
+  <div class="container">
+    <div class="hero__layout">
+      <div class="hero__content">
+        <div class="hero__eyebrow-row">
+          <span class="status-pill">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            Open to Data Science, GenAI &amp; ML roles
+          </span>
+          <span class="hero__location">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Hyderabad, India
+          </span>
+        </div>
+
+        <h1 class="hero__title" id="hero-heading" tabindex="-1">
+          <span class="hero__name">{{ site.title }}</span>
+          <span class="hero__headline">Building production <span class="text-gradient">Data Science, GenAI &amp; ML</span> solutions.</span>
+        </h1>
+
+        <p class="hero__summary">
+          <strong>{{ site.role }}</strong> at Evernorth Health Services with <strong>5.5+ years</strong>
+          of experience turning complex healthcare &amp; enterprise problems into Python &amp; SQL ML pipelines,
+          GenAI agents, FastAPI services, and AWS cloud systems.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary btn--lg" href="#projects">
+            Explore Work
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--whatsapp btn--lg" href="{{ site.social.whatsapp }}" target="_blank" rel="noopener noreferrer">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L.05 24l6.3-1.65a11.88 11.88 0 0 0 5.71 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.43Zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89a9.82 9.82 0 0 1 7 2.9 9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.88-9.91 9.88Zm5.43-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+            WhatsApp Me
+          </a>
+          <a class="btn btn--ghost btn--lg" href="{{ site.resume_url | relative_url }}" target="_blank" rel="noopener noreferrer">
+            Resume PDF
+          </a>
+        </div>
+
+        <ul class="hero__links" role="list" aria-label="Quick contact links">
+          <li>
+            <a href="{{ site.social.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </li>
+          <li>
+            <a href="{{ site.social.github }}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </li>
+          <li>
+            <a href="{{ site.social.phone }}">{{ site.phone }}</a>
+          </li>
+          <li>
+            <a href="{{ site.social.email }}">{{ site.email }}</a>
+          </li>
+        </ul>
       </div>
 
-      <p class="hero__summary">
-        I architect production-grade ML pipelines, GenAI systems, and scalable data platforms
-        for healthcare and enterprise — turning complex datasets into measurable business impact.
-      </p>
+      <div class="hero__visual">
+        <figure class="portrait-card">
+          <div class="portrait-card__frame">
+            <img
+              class="portrait-card__img"
+              src="{{ site.profile_image | relative_url }}"
+              alt="Umesh Kumar Komati presenting at a conference table"
+              width="400"
+              height="440"
+              loading="eager"
+              fetchpriority="high"
+              decoding="async"
+            >
+          </div>
+          <figcaption class="portrait-card__caption">
+            <div>
+              <span class="portrait-card__role">{{ site.role }}</span>
+              <span class="portrait-card__org">Evernorth Health Services · MSc AI/ML (UK)</span>
+            </div>
+            <span class="portrait-card__badge">5.5+ yrs</span>
+          </figcaption>
+        </figure>
 
-      <div class="hero__actions">
-        <a class="btn btn--primary" href="#projects">View Projects</a>
-        <a class="btn btn--ghost" href="{{ site.social.linkedin }}" target="_blank" rel="noopener">Connect on LinkedIn</a>
+        <div class="hero-chip hero-chip--top" aria-hidden="true">
+          <span class="hero-chip__dot hero-chip__dot--indigo"></span>
+          LangGraph · RAG · FastAPI
+        </div>
+        <div class="hero-chip hero-chip--mid" aria-hidden="true">
+          <span class="hero-chip__dot hero-chip__dot--emerald"></span>
+          Python · SQL · Machine Learning
+        </div>
+        <div class="hero-chip hero-chip--bottom" aria-hidden="true">
+          <span class="hero-chip__dot hero-chip__dot--cyan"></span>
+          AWS · Airflow · NLP
+        </div>
       </div>
+    </div>
 
-      <dl class="hero__stats">
-        <div class="hero__stat glass">
-          <dt class="hero__stat-value">5+</dt>
-          <dd class="hero__stat-label">Years Experience</dd>
+    <!-- Compact Hero Stats Strip -->
+    <div class="impact-strip-wrap reveal-item">
+      <dl class="impact-strip">
+        <div class="impact-strip__item">
+          <dt>Years Experience</dt>
+          <dd>5+</dd>
         </div>
-        <div class="hero__stat glass">
-          <dt class="hero__stat-value">20+</dt>
-          <dd class="hero__stat-label">ML Projects</dd>
+        <div class="impact-strip__item">
+          <dt>ML Projects</dt>
+          <dd>20+</dd>
         </div>
-        <div class="hero__stat glass">
-          <dt class="hero__stat-value">M.sc in AI/ML</dt>
-          <dd class="hero__stat-label">Liverpool, UK</dd>
+        <div class="impact-strip__item">
+          <dt>Liverpool, UK</dt>
+          <dd>M.sc in AI/ML</dd>
+        </div>
+        <div class="impact-strip__item">
+          <dt>Azure &amp; Oracle</dt>
+          <dd>Cloud Certified</dd>
         </div>
       </dl>
     </div>
-
-    <div class="hero__visual reveal reveal--delay">
-      <div class="hero__profile-section">
-        <div class="hero__card glass">
-          <img
-            class="hero__photo"
-            src="{{ site.profile_image | relative_url }}"
-            alt="Portrait of {{ site.title }}"
-            width="320"
-            height="320"
-            loading="eager"
-            decoding="async"
-          >
-          <div class="hero__card-glow" aria-hidden="true"></div>
-        </div>
-        
-        <div class="hero__name-container">
-          <p class="hero__role-title">Software Engineering Senior Analyst</p>
-          <h1 class="hero__title" id="hero-heading">
-            <span class="hero__name">{{ site.title }}</span>
-          </h1>
-          <p class="hero__role">
-            <span class="hero__role-text" id="hero-role-text">{{ site.tagline }}</span>
-          </p>
-        </div>
-      </div>
-
-      <div class="hero__float hero__float--tr glass" aria-hidden="true">
-        <span class="hero__float-icon">⚡</span>
-        <span class="hero__float-text">GenAI · LLM</span>
-      </div>
-      <div class="hero__float hero__float--mr glass" aria-hidden="true">
-        <span class="hero__float-icon">▲</span>
-        <span class="hero__float-text">ETL · SQL</span>
-      </div>
-      <div class="hero__float hero__float--bl glass" aria-hidden="true">
-        <span class="hero__float-icon">◈</span>
-        <span class="hero__float-text">MLOps · NLP</span>
-      </div>
-      <div class="hero__float hero__float--br glass" aria-hidden="true">
-        <span class="hero__float-icon">※</span>
-        <span class="hero__float-text">Python · Tableau</span>
-      </div>
-    </div>
   </div>
-
-  <a class="hero__scroll" href="#about" aria-label="Scroll to about section">
-    <span class="hero__scroll-line" aria-hidden="true"></span>
-  </a>
 </section>

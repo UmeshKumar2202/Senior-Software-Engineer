@@ -1,42 +1,107 @@
-<section class="section" id="projects" aria-labelledby="projects-heading">
+<section class="section" id="projects" tabindex="-1" aria-labelledby="projects-heading">
   <div class="container">
-    <header class="section__header reveal">
-      <span class="section__eyebrow">Projects</span>
-      <h2 class="section__title" id="projects-heading">Selected work</h2>
-      <p class="section__subtitle">Production systems and research spanning GenAI, data engineering, and ML.</p>
-    </header>
+    <div class="section__header-row reveal-item">
+      <header class="section__header section__header--tight">
+        <span class="section__eyebrow">03 / Selected Work</span>
+        <h2 class="section__title" id="projects-heading">Featured systems &amp; case studies</h2>
+        <p class="section__subtitle">
+          Flagship GenAI, data engineering, and ML projects from my latest work. Click any project to inspect its architecture.
+        </p>
+      </header>
 
-    <div class="projects__grid">
+      <div class="filter-bar" role="group" aria-label="Filter projects by category">
+        <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+          All <span class="filter-btn__count">{{ site.data.projects | size }}</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="genai" aria-pressed="false">GenAI &amp; LLM</button>
+        <button type="button" class="filter-btn" data-filter="data" aria-pressed="false">Data &amp; Cloud</button>
+        <button type="button" class="filter-btn" data-filter="ml" aria-pressed="false">ML &amp; Research</button>
+      </div>
+    </div>
+
+    <div class="projects-grid" id="projects-grid">
       {% for project in site.data.projects %}
-      <article class="project-card glass reveal {% if project.featured %}project-card--featured{% endif %}" style="--reveal-delay: {{ forloop.index0 | times: 80 }}ms">
-        <div class="project-card__header">
+      <article
+        class="project-card surface reveal-item{% if project.hero_span %} project-card--hero{% endif %}"
+        data-category="{{ project.filter }}"
+        data-project-id="{{ project.id }}"
+      >
+        <div class="project-card__glow" aria-hidden="true"></div>
+
+        <div class="project-card__top">
           <span class="project-card__category">{{ project.category }}</span>
-          {% if project.featured %}
-          <span class="project-card__badge">Featured</span>
+          <span class="project-card__year">{{ project.year }}</span>
+        </div>
+
+        <div class="project-card__body">
+          <div class="project-card__copy">
+            <h3 class="project-card__title">{{ project.title }}</h3>
+            <p class="project-card__desc">{{ project.summary }}</p>
+
+            {% if project.metrics %}
+            <dl class="project-card__metrics">
+              {% for metric in project.metrics %}
+              <div>
+                <dt>{{ metric.label }}</dt>
+                <dd>{{ metric.value }}</dd>
+              </div>
+              {% endfor %}
+            </dl>
+            {% endif %}
+          </div>
+
+          {% if project.diagram == "qe" %}
+          <div class="mini-arch" aria-hidden="true">
+            <div class="mini-arch__label">Agentic Pipeline Flow</div>
+            <div class="mini-arch__flow">
+              <div class="mini-arch__node">
+                <strong>Jira / FRS</strong>
+                <span>3 yrs history</span>
+              </div>
+              <span class="mini-arch__arrow">→</span>
+              <div class="mini-arch__node mini-arch__node--accent">
+                <strong>RAG + ML</strong>
+                <span>LangGraph</span>
+              </div>
+              <span class="mini-arch__arrow">→</span>
+              <div class="mini-arch__node">
+                <strong>Test &amp; SQL</strong>
+                <span>DAG runner</span>
+              </div>
+              <span class="mini-arch__arrow">→</span>
+              <div class="mini-arch__node mini-arch__node--cyan">
+                <strong>AWS</strong>
+                <span>CI/CD + Logs</span>
+              </div>
+            </div>
+          </div>
+          {% elsif project.diagram == "spend" %}
+          <div class="mini-preview mini-preview--spend" aria-hidden="true">
+            <div class="mini-preview__bubble">“Compare Q3 spend variance by vendor”</div>
+            <div class="mini-preview__sql">SELECT vendor, SUM(amount) … → Tableau KPI</div>
+          </div>
+          {% elsif project.diagram == "tamr" %}
+          <div class="mini-preview mini-preview--tamr" aria-hidden="true">
+            <span>Airflow DAG</span><span>→</span><span>TAMR Clusters</span><span>→</span><span>BERT / LSTM</span>
+          </div>
           {% endif %}
         </div>
 
-        <h3 class="project-card__title">{{ project.title }}</h3>
-        <p class="project-card__desc">{{ project.description }}</p>
-
-        {% if project.metrics %}
-        <dl class="project-card__metrics">
-          {% for metric in project.metrics %}
-          <div class="project-card__metric">
-            <dt>{{ metric.label }}</dt>
-            <dd>{{ metric.value }}</dd>
-          </div>
+        <ul class="tag-list project-card__tech" role="list" aria-label="Technologies used">
+          {% for tech in project.tech limit:6 %}
+          <li class="tag">{{ tech }}</li>
           {% endfor %}
-        </dl>
-        {% endif %}
-
-        <ul class="project-card__tech" role="list" aria-label="Technologies used">
-          {% for tech in project.tech %}
-          <li>{{ tech }}</li>
-          {% endfor %}
+          {% if project.tech.size > 6 %}
+          <li class="tag tag--muted">+{{ project.tech.size | minus: 6 }}</li>
+          {% endif %}
         </ul>
 
-        <div class="project-card__shine" aria-hidden="true"></div>
+        <div class="project-card__footer">
+          <button type="button" class="project-card__cta" data-open-project="{{ project.id }}">
+            Inspect Case Study
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
+        </div>
       </article>
       {% endfor %}
     </div>

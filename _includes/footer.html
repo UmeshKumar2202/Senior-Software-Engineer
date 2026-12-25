@@ -1,10 +1,22 @@
 <footer class="footer">
   <div class="container footer__inner">
-    <p class="footer__copy">
-      &copy; {{ 'now' | date: '%Y' }} {{ site.title }}. Crafted with precision.
-    </p>
+    <div class="footer__brand">
+      <span class="nav__logo-mark footer__mark" aria-hidden="true">UK</span>
+      <p class="footer__copy">
+        &copy; {{ 'now' | date: '%Y' }} {{ site.title }}.
+      </p>
+    </div>
+
+    <ul class="footer__links" role="list">
+      <li><a href="{{ site.social.whatsapp }}" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+      <li><a href="{{ site.social.phone }}">{{ site.phone }}</a></li>
+      <li><a href="{{ site.social.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="{{ site.social.github }}" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="{{ site.resume_url | relative_url }}" target="_blank" rel="noopener noreferrer">Resume</a></li>
+    </ul>
+
     <a class="footer__top" href="#hero" aria-label="Back to top">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
     </a>
   </div>
 </footer>

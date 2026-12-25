@@ -1,39 +1,82 @@
-<section class="section section--alt" id="skills" aria-labelledby="skills-heading">
+<section class="section section--alt" id="skills" tabindex="-1" aria-labelledby="skills-heading">
   <div class="container">
-    <header class="section__header reveal">
-      <span class="section__eyebrow">Skills</span>
-      <h2 class="section__title" id="skills-heading">Technical toolkit</h2>
+    <header class="section__header reveal-item">
+      <span class="section__eyebrow">04 / Toolkit &amp; Credentials</span>
+      <h2 class="section__title" id="skills-heading">Technical depth, awards &amp; education</h2>
+      <p class="section__subtitle">
+        Modern AI, cloud, and data engineering stack refined across enterprise deployments and postgraduate research.
+      </p>
     </header>
 
-    <div class="skills__grid">
+    <div class="skills-grid">
       {% for category in site.data.skills.categories %}
-      <div class="skills__group glass reveal" style="--reveal-delay: {{ forloop.index0 | times: 60 }}ms">
-        <h3 class="skills__group-title">{{ category.name }}</h3>
-        <ul class="skills__list" role="list">
+      <div class="skill-card surface reveal-item">
+        <div class="skill-card__header">
+          <span class="skill-card__icon" aria-hidden="true">
+            {% case category.icon %}
+            {% when 'sparkles' %}
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3z"/></svg>
+            {% when 'code' %}
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
+            {% when 'cloud' %}
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+            {% when 'database' %}
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+            {% else %}
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7l10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+            {% endcase %}
+          </span>
+          <h3 class="skill-card__title">{{ category.name }}</h3>
+        </div>
+        <ul class="tag-list" role="list">
           {% for item in category.items %}
-          <li class="skills__tag">{{ item }}</li>
+          <li class="tag">{{ item }}</li>
           {% endfor %}
         </ul>
       </div>
       {% endfor %}
     </div>
 
-    <div class="skills__extras reveal">
-      <div class="skills__extra glass">
-        <h3 class="skills__extra-title">Certifications</h3>
-        <ul role="list">
-          {% for cert in site.data.skills.certifications %}
-          <li>{{ cert }}</li>
+    <div class="credentials-grid">
+      <div class="cred-card surface reveal-item">
+        <span class="cred-card__eyebrow">Accomplishments &amp; Awards</span>
+        <ul class="awards-list" role="list">
+          {% for award in site.data.skills.awards %}
+          <li>
+            <strong>{{ award.title }}</strong>
+            <span class="awards-list__context">{{ award.context }}</span>
+            <p>{{ award.description }}</p>
+          </li>
           {% endfor %}
         </ul>
       </div>
-      <div class="skills__extra glass">
-        <h3 class="skills__extra-title">Education</h3>
-        <ul class="skills__edu" role="list">
+
+      <div class="cred-card surface reveal-item">
+        <span class="cred-card__eyebrow">Certifications</span>
+        <ul class="certs-list" role="list">
+          {% for cert in site.data.skills.certifications %}
+          <li>
+            <span class="certs-list__mark" aria-hidden="true">✓</span>
+            <div>
+              <strong>{{ cert.name }}</strong>
+              <span>{{ cert.issuer }}</span>
+            </div>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+
+      <div class="cred-card surface reveal-item">
+        <span class="cred-card__eyebrow">Education</span>
+        <ul class="edu-list" role="list">
           {% for edu in site.data.skills.education %}
           <li>
             <strong>{{ edu.degree }}</strong>
-            <span>{{ edu.school }} · {{ edu.period }}</span>
+            <span class="edu-list__school">{{ edu.school }}</span>
+            <span class="edu-list__meta">{{ edu.period }} · {{ edu.location }}</span>
+            {% if edu.detail %}
+            <p class="edu-list__detail">{{ edu.detail }}</p>
+            {% endif %}
           </li>
           {% endfor %}
         </ul>

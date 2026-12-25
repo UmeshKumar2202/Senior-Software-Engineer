@@ -1,31 +1,50 @@
 categories:
-  - name: AI & Machine Learning
-    items: [LLM, NLP, BERT, LSTM, PyTorch, TensorFlow, Scikit-learn, MLOps]
-  - name: Data Engineering
-    items: [Airflow, PySpark, ETL, SQL, AWS Lambda, S3, Data Pipelines]
-  - name: Languages & Frameworks
-    items: [Python, Java, Oracle SQL, React]
+  - name: AI, ML & GenAI
+    icon: sparkles
+    items: [LangGraph, LangChain, RAG, LLM, Prompt Engineering, PyTorch, TensorFlow, scikit-learn, BERT, LSTM, NLP, Neural Networks]
+  - name: Languages & Backend
+    icon: code
+    items: [Python, FastAPI, Oracle SQL, REST APIs, JavaScript, Java]
   - name: Cloud & DevOps
-    items: [Azure, AWS, Jenkins, Git, CI/CD, Docker]
-  - name: Analytics & Viz
-    items: [Tableau, Matplotlib, Seaborn, Pandas, NumPy]
-  - name: Test Automation
-    items: [Selenium, Cucumber, TestNG, Opkey]
+    icon: cloud
+    items: [AWS ECS, ECR, S3, Lambda, DynamoDB, IAM, VPC, Secrets Manager, CloudWatch, GitHub Actions, Terraform, Jenkins, CI/CD, Git, Azure Fundamentals]
+  - name: Data Science & Engineering
+    icon: database
+    items: [Apache Airflow, PySpark, ETL Pipelines, Pandas, NumPy, EDA, Statistics, Tableau, OBIEE, Matplotlib, Seaborn, TAMR, Databricks]
+  - name: Delivery & Quality
+    icon: layers
+    items: [Agile / Scrum, Jira, Confluence, Zephyr, ALM, Atlassian, Opkey, SDLC, Technical Documentation]
+
+awards:
+  - title: Pinnacle Award
+    context: Project Funding & Innovation
+    description: Recognized for exceptional contribution and securing project funding from stakeholders for the POC.
+  - title: Elite Awards
+    context: Accenture & Evernorth
+    description: Earned Elite Awards for outstanding performance across both Accenture and Evernorth Health Services.
+  - title: Chess & Cricket Honors
+    context: Company Competitions
+    description: Won multiple awards in chess and cricket tournaments held within the organization.
 
 certifications:
-  - AZ-900 Microsoft Azure Fundamentals
-  - Oracle Certified Foundation Associate
+  - name: AZ-900 — Microsoft Azure Fundamentals
+    issuer: Microsoft
+  - name: Oracle Certified Foundation Associate
+    issuer: Oracle
 
 education:
-  - degree: MSc Machine Learning & AI
-    school: Liverpool John Moores University
+  - degree: Master of Science in Machine Learning & AI
+    school: Liverpool John Moores University, United Kingdom
     period: Mar 2022 — Jul 2024
     location: Liverpool, UK
-  - degree: PG Diploma in ML & AI
-    school: IIIT Bangalore
-    period: Mar 2022 — Jun 2023
-    location: Bengaluru, IN
-  - degree: B.E. Electronics & Communication
-    school: MVSR Engineering College, Osmania University
+    detail: "Key projects: Time Series Analysis, Telecom Churn, Lexical & Syntactic NLP, Airflow Pipelines, PySpark Analytics."
+  - degree: Bachelor of Engineering in Electronics & Communication
+    school: MVSR Engineering College — Osmania University
     period: Jun 2018 — May 2021
     location: Hyderabad, IN
+    detail: "Percentage: 81%"
+  - degree: Secondary School Certificate
+    school: Bhashyam High School
+    period: Jun 2014 — Apr 2015
+    location: Hyderabad, IN
+    detail: "GPA: 9.3 / 10"

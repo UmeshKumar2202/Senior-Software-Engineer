@@ -1,21 +1,39 @@
 - company: Evernorth Health Services
   role: Software Engineering Senior Analyst
   period: Nov 2025 — Present
+  duration: Current
   location: Hyderabad, IN
+  summary: >-
+    Leading enterprise GenAI and ML application engineering, Python & SQL analytics,
+    AWS cloud deployment, and cross-functional AI/ML delivery.
   highlights:
-    - Developed and deployed a GenAI chatbot leveraging LLMs for natural-language spend analytics
-    - Built interactive dashboards and KPI visualizations for real-time business decision-making
-    - Designed Data Science POCs to evaluate AI/ML feasibility and accelerate solution adoption
-    - Led cross-functional initiatives from requirements through model deployment across departments
-    - Mentored junior engineers and partnered with Opkey automation team on test coverage
+    - Developed and deployed an enterprise GenAI application using Python, FastAPI, and LLM APIs to convert Jira user stories and FRS context into structured, reviewable test cases, test plans, and SQL scripts, and enable natural-language spend querying.
+    - Drove AWS application deployment and end-to-end validation across ECS, ECR, Load Balancing, VPC networking, Secrets Manager, CloudWatch, and GitHub Actions; partnered with infrastructure engineering on Terraform-standardized resources.
+    - Translated legacy Oracle procedures, functions, XML, and WebFOCUS reports into Python and SQL and migrated the application to Databricks.
+    - Built interactive dashboards and KPI visualizations delivering real-time insights to sharpen executive decision-making.
+    - Championed cross-functional AI/ML initiatives across departments, collaborating with the Opkey automation team to boost test coverage and reduce manual effort.
+    - Led data preprocessing, exploratory analysis, and mentored junior team members to sustain high delivery quality.
+  stack: [Python, FastAPI, LLM APIs, RAG, LangGraph, AWS ECS, Terraform, GitHub Actions, Databricks, Oracle SQL, Tableau, Opkey]
 
-- company: Accenture
+- company: Accenture Solution Pvt Ltd
   role: Software Engineering Analyst
   period: Aug 2021 — Oct 2025
+  duration: 4+ yrs
   location: Hyderabad, IN
+  summary: >-
+    Engineered scalable Python automation, predictive ML models, and multi-source
+    data workflows driving measurable accuracy, efficiency, and margin improvements.
+  metrics:
+    - value: "+20%"
+      label: Operational efficiency
+    - value: "+15%"
+      label: Predictive accuracy
+    - value: "+25%"
+      label: Contribution margin
   highlights:
-    - Built and optimized ML models with EDA, feature engineering, and tuning — improving model accuracy and robustness
-    - Designed scalable Python solutions that boosted operational efficiency by 20%
-    - Orchestrated ETL pipelines and ensured data integrity across multi-source datasets
-    - Drove team contribution margin up 25% through cross-team collaboration and innovation
-    - Won Pinnacle Award and five Applause Awards for outstanding client delivery
+    - Enhanced strategic planning and architectural design by implementing scalable Python solutions that boosted operational efficiency by 20%.
+    - Optimized analytic systems and predictive ML models via rigorous EDA, feature engineering, and hyperparameter tuning — lifting accuracy by 15%.
+    - Collaborated across teams to clear delivery dependencies and led initiatives that increased team contribution margin by 25%.
+    - Collected, cleaned, and validated multi-source enterprise datasets to maintain high data quality and modeling integrity.
+    - Initiated and executed innovation activities introducing new ideas for continuous engineering process improvement.
+  stack: [Python, SQL, Scikit-learn, TensorFlow, PyTorch, Airflow, EDA, Feature Engineering, AWS, Azure]

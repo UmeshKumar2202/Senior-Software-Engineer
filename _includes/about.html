@@ -1,67 +1,83 @@
-<section class="section" id="about" aria-labelledby="about-heading">
+<section class="section" id="about" tabindex="-1" aria-labelledby="about-heading">
   <div class="container">
-    <header class="section__header reveal">
-      <span class="section__eyebrow">About</span>
-      <h2 class="section__title" id="about-heading">Engineering intelligence at scale</h2>
+    <header class="section__header reveal-item">
+      <span class="section__eyebrow">01 / About</span>
+      <h2 class="section__title" id="about-heading">From research intuition to production systems</h2>
+      <p class="section__subtitle">
+        I bridge machine learning, agentic LLM engineering, and cloud data infrastructure to ship measurable business outcomes.
+      </p>
     </header>
 
-    <div class="about__grid">
-      <div class="about__content reveal">
-        <p class="about__lead">
-          Performance-driven data scientist and engineer with ~5 years building end-to-end
-          machine learning solutions and scalable data pipelines across healthcare, insurance,
-          and enterprise analytics.
+    <div class="about-grid">
+      <div class="about-narrative surface reveal-item">
+        <p class="about-narrative__lead">
+          I'm a Data Science &amp; AI Engineering professional with around <strong>5.5 years of experience</strong>
+          designing end-to-end ML models, GenAI agentic workflows, and resilient data pipelines across
+          healthcare, insurance, and enterprise platforms.
         </p>
         <p>
-          From fine-tuning LLMs for natural-language spend analytics at Evernorth to orchestrating
-          Airflow DAGs and deploying models on AWS Lambda at Accenture — I specialize in translating
-          ambiguous business problems into production-ready AI systems.
+          Today at <strong>Evernorth Health Services</strong>, I architect enterprise GenAI and ML applications using
+          Python, SQL, FastAPI, LangGraph-inspired orchestration, and AWS — automating test planning,
+          SQL script generation, and natural-language spend querying, alongside analytics pipelines and
+          cloud modernization initiatives.
         </p>
         <p>
-          MSc in Machine Learning &amp; AI from Liverpool John Moores University. Recognized with
-          the Pinnacle Award and five Applause Awards for exceptional client delivery.
+          Backed by an <strong>MSc in Machine Learning &amp; AI</strong> from Liverpool John Moores University (UK),
+          <strong>20+ real-world projects</strong>, the <strong>Pinnacle Award</strong>, and <strong>Elite Awards</strong>
+          at both Accenture and Evernorth, I focus on reliable engineering that teams actually trust in production.
         </p>
 
-        <ul class="about__highlights" role="list">
-          <li class="about__highlight glass">
-            <span class="about__highlight-icon" aria-hidden="true">01</span>
+        <ul class="pillars" role="list">
+          <li class="pillar">
+            <span class="pillar__num" aria-hidden="true">01</span>
             <div>
-              <strong>GenAI &amp; LLM Systems</strong>
-              <span>Chatbots, prompt engineering, NL-to-SQL</span>
+              <h3>Data Science &amp; ML</h3>
+              <p>Python, SQL, BERT, LSTM, Random Forest, feature engineering &amp; EDA.</p>
             </div>
           </li>
-          <li class="about__highlight glass">
-            <span class="about__highlight-icon" aria-hidden="true">02</span>
+          <li class="pillar">
+            <span class="pillar__num" aria-hidden="true">02</span>
             <div>
-              <strong>Data Pipeline Architecture</strong>
-              <span>Airflow, ETL, multi-source ingestion</span>
+              <h3>GenAI &amp; Agentic AI</h3>
+              <p>FastAPI, LangGraph, RAG, structured outputs, prompt engineering &amp; NL-to-SQL.</p>
             </div>
           </li>
-          <li class="about__highlight glass">
-            <span class="about__highlight-icon" aria-hidden="true">03</span>
+          <li class="pillar">
+            <span class="pillar__num" aria-hidden="true">03</span>
             <div>
-              <strong>ML in Production</strong>
-              <span>BERT, LSTM, Random Forest on cloud</span>
+              <h3>Pipelines &amp; AWS Cloud</h3>
+              <p>Apache Airflow DAGs, PySpark, AWS cloud deployment, CI/CD &amp; Tableau KPIs.</p>
             </div>
           </li>
         </ul>
       </div>
 
-      <aside class="about__aside reveal reveal--delay" aria-label="Quick facts">
-        <div class="about__card glass">
-          <h3 class="about__card-title">Currently</h3>
-          <p class="about__card-value">Software Engineering Senior Analyst</p>
-          <p class="about__card-sub">Evernorth Health Services · Hyderabad</p>
+      <aside class="facts-stack reveal-item" aria-label="Quick profile facts">
+        <div class="fact-card surface">
+          <span class="fact-card__label">Current Role</span>
+          <strong class="fact-card__value">Software Engineering Senior Analyst</strong>
+          <span class="fact-card__meta">Evernorth Health Services · Nov 2025 — Present</span>
         </div>
-        <div class="about__card glass">
-          <h3 class="about__card-title">Focus</h3>
-          <p class="about__card-value">AI/ML · Data Engineering · GenAI</p>
-          <p class="about__card-sub">Healthcare &amp; enterprise analytics</p>
+
+        <div class="fact-card surface">
+          <span class="fact-card__label">Core Domains</span>
+          <strong class="fact-card__value">Healthcare, Insurance &amp; Enterprise AI</strong>
+          <span class="fact-card__meta">Intelligent QE · Spend Analytics · Workforce ML</span>
         </div>
-        <div class="about__card glass">
-          <h3 class="about__card-title">Education</h3>
-          <p class="about__card-value">MSc ML &amp; AI</p>
-          <p class="about__card-sub">Liverpool John Moores University</p>
+
+        <div class="fact-card surface">
+          <span class="fact-card__label">Academic Foundation</span>
+          <strong class="fact-card__value">MSc Machine Learning &amp; AI</strong>
+          <span class="fact-card__meta">Liverpool John Moores University, UK · 2022–2024</span>
+        </div>
+
+        <div class="fact-card surface fact-card--accent">
+          <span class="fact-card__label">Direct Line / WhatsApp</span>
+          <strong class="fact-card__value">{{ site.phone }}</strong>
+          <div class="fact-card__actions">
+            <a class="fact-card__link" href="{{ site.social.whatsapp }}" target="_blank" rel="noopener noreferrer">Open WhatsApp →</a>
+            <a class="fact-card__link" href="{{ site.social.phone }}">Call</a>
+          </div>
         </div>
       </aside>
     </div>
